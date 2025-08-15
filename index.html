@@ -1,0 +1,76 @@
+<!-- index.html-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvel Explorer</title>
+    <!-- Link to our custom CSS file -->
+    <link rel="stylesheet" href="styles/styles.css">
+    <!-- Link to a font, we'll import it inside our CSS file -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+    <div class="marvel-app">
+        <!-- Header Section -->
+        <header class="header">
+            <h1 class="header__title">MARVEL</h1>
+            <div class="search-bar">
+                <input id="searchInput" type="text" placeholder="Type to search..." class="search-bar__input">
+                <button id="searchButton" class="search-bar__button">Search</button>
+            </div>
+            <div class="header__buttons">
+                <button id="homeButton" class="header__button">Home</button>
+                <button id="favoritesButton" class="header__button header__button--favorite">FAV</button>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Character list page -->
+            <div id="character-list" class="character-list">
+                <!-- Character cards will be injected here -->
+            </div>
+            
+            <!-- Pagination Controls -->
+            <div id="pagination-controls" class="pagination">
+                <button id="prevButton" class="pagination__button" disabled>Previous</button>
+                <span id="page-number" class="pagination__page-number">Page 1</span>
+                <button id="nextButton" class="pagination__button">Next</button>
+            </div>
+
+            <!-- Character details page -->
+            <div id="character-details" class="character-details character-details--hidden">
+                <div class="character-details__card">
+                    <img id="detail-image" src="" alt="Character Image" class="character-details__image character-details__image--glow">
+                    <div class="character-details__info">
+                        <h2 id="detail-name" class="character-details__name"></h2>
+                        <h3 class="character-details__comics-title">Comics:</h3>
+                        <ul id="comics-list" class="character-details__comics-list">
+                            <!-- Comics list will be injected here -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Loading Indicator -->
+            <div id="loading" class="loading loading--hidden">
+                <div class="loading__spinner">
+                    <svg class="loading__svg" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <circle class="loading__circle" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                        <path class="loading__path" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    <span class="loading__text">Loading Marvel Heroes...</span>
+                </div>
+            </div>
+            
+        </main>
+    </div>
+
+    <!-- Link to our JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>

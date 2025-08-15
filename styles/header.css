@@ -1,0 +1,48 @@
+/* --- Header Block --- */
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    background-color: #1a202c;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    margin-bottom: 2rem;
+    gap: 1rem;
+}
+
+.header__title {
+    font-size: 1.875rem; 
+    font-weight: 700; 
+    color: #ef4444;
+}
+
+.header__buttons {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.header__button {
+    padding: 0.5rem 1rem;
+    background-color: #2563eb;
+    color: white;
+    font-weight: 600; 
+    border-radius: 9999px; 
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.header__button:hover {
+    background-color: #1d4ed8;
+}
+
+.header__button--favorite {
+    background-color: #dc2626;
+}
+
+.header__button--favorite:hover {
+    background-color: #b91c1c;
+}

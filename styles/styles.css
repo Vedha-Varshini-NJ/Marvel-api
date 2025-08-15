@@ -1,0 +1,115 @@
+/* styles.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url("header.css");
+@import url("search.css");
+@import url("character.css");
+
+/* --- General Styles --- */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0d1a26;
+    color: #e2e8f0;
+    margin: 0;
+    padding: 2rem;
+}
+
+.marvel-app {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+/* --- Loading Block --- */
+.loading {
+    text-align: center;
+    font-size: 1.25rem; 
+    color: #60a5fa;
+    margin-top: 2.5rem;
+    display: flex;
+    justify-content: center;
+}
+
+.loading--hidden {
+    display: none;
+}
+
+.loading__spinner {
+    display: flex;
+    align-items: center;
+}
+
+.loading__svg {
+    animation: spin 1s linear infinite;
+    margin-right: 0.75rem;
+    height: 2rem;
+    width: 2rem;
+    color: #60a5fa;
+}
+
+.loading__circle {
+    opacity: 0.25;
+}
+
+.loading__path {
+    opacity: 0.75;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* --- Pagination Block --- */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.pagination__button {
+    padding: 0.5rem 1rem;
+    background-color: #2563eb;
+    color: white;
+    font-weight: 600; 
+    border-radius: 9999px; 
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.pagination__button:hover:not(:disabled) {
+    background-color: #1d4ed8;
+}
+
+.pagination__button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.pagination__page-number {
+    font-size: 1.125rem; 
+    font-weight: 600; 
+    color: #60a5fa;
+}
+
+/* --- Responsive Layouts --- */
+@media (min-width: 768px) {
+    .header {
+        flex-direction: row;
+    }
+    .character-details__card {
+        flex-direction: row;
+    }
+    .character-details__image {
+        width: 33.333333%; 
+    }
+    .search-bar {
+        max-width: none;
+    }
+}

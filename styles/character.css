@@ -1,0 +1,126 @@
+
+/* --- Character List Block --- */
+.character-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+/* --- Character Card Block --- */
+.character-card {
+    position: relative;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+    background-color: #2d3748;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.character-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.character-card--favorite {
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.7);
+}
+
+.character-card__image {
+    width: 100%;
+    height: 12rem; 
+    object-fit: cover;
+    border-radius: 0.375rem; 
+    margin-bottom: 1rem;
+}
+
+.character-card__footer {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 1rem;
+    background: linear-gradient(to top, #111827, rgba(17, 24, 39, 0));
+}
+
+.character-card__name {
+    font-size: 1.25rem; 
+    font-weight: 700; 
+    color: white;
+}
+
+.character-card__favorite-button {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    padding: 0.5rem;
+    border-radius: 9999px; 
+    background-color: rgba(17, 24, 39, 0.7);
+    transition: background-color 0.3s ease;
+}
+
+.character-card__favorite-button:hover {
+    background-color: rgba(17, 24, 39, 1);
+}
+
+.character-card__favorite-icon {
+    width: 1.5rem; 
+    height: 1.5rem; 
+    color: white;
+}
+
+.character-card__favorite-icon--selected {
+    color: #ef4444;
+}
+
+/* --- Character Details Block --- */
+.character-details {
+    display: block;
+}
+
+.character-details--hidden {
+    display: none;
+}
+
+.character-details__card {
+    background-color: #1a202c;
+    border-radius: 0.5rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.character-details__image {
+    width: 100%;
+    border-radius: 0.5rem;
+    object-fit: cover;
+}
+
+.character-details__image--glow {
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.7);
+}
+
+.character-details__name {
+    font-size: 2.25rem; 
+    font-weight: 800; 
+    color: #60a5fa;
+    margin-bottom: 0.5rem;
+}
+
+.character-details__comics-title {
+    font-size: 1.125rem; 
+    font-weight: 600; 
+    color: #9ca3af;
+    margin-bottom: 1rem;
+}
+
+.character-details__comics-list {
+    color: #d1d5db;
+    list-style: disc;
+    list-style-position: inside;
+    height: 24rem; 
+    overflow-y: auto;
+    padding-right: 1rem;
+}
